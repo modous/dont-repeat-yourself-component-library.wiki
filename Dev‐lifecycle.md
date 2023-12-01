@@ -177,4 +177,25 @@ Ik heb daarna zelf ook de Navigatie Component getest door middel van een User te
 
 Ook is mijn code volledig responsive dit heb ik zelf getest op verschillende beeldbreedtes ik gebruik hiervoor media query's.
 
+## Google Lighthouse test
+
+Resultaten mobiel
+
+<img width="203" alt="Schermafbeelding 2023-11-23 om 10 21 26" src="https://github.com/Stefan-Espant/dont-repeat-yourself-component-library/assets/89298385/1456a254-699a-462a-afc4-d88778e2997d">
+
+Resultaten op Desktop
+
+<img width="198" alt="Schermafbeelding 2023-11-23 om 10 21 44" src="https://github.com/Stefan-Espant/dont-repeat-yourself-component-library/assets/89298385/e4aa1055-5ab1-4922-a90c-a12216766546">
+
+
+### Toegankelijkheid
+
+De toegankelijkheid gaf op mobiel en desktop een score van 100%. 
+
+### Performance
+
+De performance was veel slechter op zowel mobiel als desktop. Dat lag aan de grote afbeeldingen. 
+
+![Schermafbeelding 2023-11-23 om 20 16 13](https://github.com/Stefan-Espant/dont-repeat-yourself-component-library/assets/89298385/fe9d5580-c391-47ef-8950-1b7c1326f1e4)
+
 
