@@ -37,10 +37,9 @@ aparte filters implementeren voor bijv sdg, fase etc
 zoeken/filters moeten uit standaard componenten bestaan die makkelijk vervangen moeten kunnen worden door non designers  
 
 ## Github projectboard
-> woensdag 22 november 2023 · Gezamelijk
+> woensdag 22 november 2023 · Mohamed
 
-Ook hebben we het projectboard gekoppeld aan de huidige repository om issues van sprint 16. te laten invoegen om op te pakken. 
-Deze staan voor nu nog in no status, behalve de issue over het verwerken van `atomic design` in het card overview component. Hier wordt al aan gewerkt.
+We hebben het projectboard gekoppeld van strandeiland gekoppeld aan de huidige repository zodat we de oude issues mee konden nemen naar de nieuwe project. Ook heb ik nieuwe issues aangemaakt en mijn naam eraan gekoppeld. Voor de issues waar ik gelijk mee te werk zou gaan heb ik verplaatst naar in progress. Ik heb de atomic design van mijn navigatie bar toegevoegd en gewerkt aan de 17 sustainable life goals die op elke wens zou moeten komen te staan. 
 
 <img width="1351" alt="Schermafbeelding 2023-11-23 om 10 44 04" src="https://github.com/Stefan-Espant/dont-repeat-yourself-component-library/assets/89298385/2a0e1bb2-818e-48a4-872c-b689543461d8">
 
