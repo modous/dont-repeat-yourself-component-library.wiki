@@ -1,0 +1,73 @@
+Welcome to the dont-repeat-yourself-component-library wiki!
+
+
+# Analyseren
+
+# 1e cyclus 🔁
+
+## Team Canvas
+> maandag 20 november 2023 · gezamelijk
+
+Vandaag bespraken we het Team Canvas. Omdat we tijdens sprint 14. dezelfde opdrachtgever hadden besloten we alleen het hoofddoel aan te passen. Voor de rest waren er geen grote veranderingen.
+
+<img width="711" alt="Schermafbeelding 2023-11-20 om 16 53 42" src="https://github.com/Stefan-Espant/dont-repeat-yourself-component-library/assets/89298385/5c4ab945-667c-46ad-a6e7-7cf3a28b40d5">
+
+## Code conventies
+> maandag 20 november 2023 · gezamelijk
+
+In tegenstelling tot voorgaande projecten, begonnen we ook met code conventies om onze code zoveel mogelijk op elkaar te laten lijken om een beweging op te gaan. Zo spraken we af hoe we html, css en javascript schrijven. Bijvoorbeeld het gebruik van camelCasing van id's in css en variablen in javascript. 
+
+Deze afspraken hadden we via Discord gemaakt en staan op gesteld in een Markdown bestand in de codebase.
+
+<img width="1433" alt="Schermafbeelding 2023-11-20 om 16 56 08" src="https://github.com/Stefan-Espant/dont-repeat-yourself-component-library/assets/89298385/7373b26d-4f2d-4633-8a71-2eff6bfc3d7f">
+
+## Feedback sprint 14
+> woensdag 22 november 2023 · Mokhtar 
+
+Om weer grip te krijgen op het project heeft Mokhtar de opname van sprint 14. nog eens bekeken en genoemde feedback genoteerd.
+
+**Feedback van Michel**
+
+status lijn omlaag trekken  
+status tekst duidelijker maken zonder outline  
+foto's vierkant  
+zoekbalk pas laten werken na zoeken ivm data verkeer  
+zoeken op fase/thema  
+aparte filters implementeren voor bijv sdg, fase etc  
+zoeken/filters moeten uit standaard componenten bestaan die makkelijk vervangen moeten kunnen worden door non designers  
+
+## Github projectboard
+> woensdag 22 november 2023 · Gezamelijk
+
+Ook hebben we het projectboard gekoppeld aan de huidige repository om issues van sprint 16. te laten invoegen om op te pakken. 
+Deze staan voor nu nog in no status, behalve de issue over het verwerken van `atomic design` in het card overview component. Hier wordt al aan gewerkt.
+
+<img width="1351" alt="Schermafbeelding 2023-11-23 om 10 44 04" src="https://github.com/Stefan-Espant/dont-repeat-yourself-component-library/assets/89298385/2a0e1bb2-818e-48a4-872c-b689543461d8">
+
+[Bekijk het projectboard](https://github.com/users/Stefan-Espant/projects/10/views/1)
+
+## Nieuwe indeling wiki
+> woensdag 22 november 2023 · Stefan
+
+Om de documentatie goed op orde te houden, hanteren we weer de Developer Life Cycle (DLC) om de scrum methode goed in kaart te brengen. Voor deze indeling zijn twee dingen nieuw op basis van de feedback die is gegeven. 
+
+* Met behulp van de `h1` geven we vanavond nu aan welke cyclus van de `DLC` de activiteit is uitgevoerd. Omdat de DLC meerdere keren is doorlopen laten we dat op deze wijze zien.
+* Vanaf nu is bij `ontwerpen` en `bouwen` een kopje te zien genaamd: Tip voor de ontwerper/ontwikkelaar 💡. Hiermee willen we aangeven hoe zij verder met het project kunnen. Zo vertellen we aan de ontwerper dat er bijvoorbeeld van een Figma ontwerp gebruik is gemaakt en voor de ontwikkelaar van de methode `atomic design` is gebruikt om componenten op te delen in kleinere materie.
+
+# 2e cyclus 🔁
+
+## Collaborating conventions
+> maandag 27 november 2023 · Stefan
+
+Tijdens de tweede week was ik niet helemaal tevreden over de samenwerking. Ik merkte dat er weinig gepusht werd en de commits die geschreven werden niet heel goed aangaven wat er exact verandert was. Ik stuurde mijn team een bericht in Discord of iedereen eerder aanwezig kon zijn en we een aantal `collaborator conventions` konden opschrijven. Om in hetzelfde bestand te werken deelde ik een Share Code link waarmee zij konden meedoen en conventies op schrijven om het samenwerken te verbeteren.  
+
+<img width="1352" alt="Schermafbeelding 2023-11-27 om 13 19 37" src="https://github.com/Stefan-Espant/dont-repeat-yourself-component-library/assets/89298385/34faddb3-3f2f-481a-a25f-d55b6b52fa8d">
+
+
+
+
+
+
+
+
+
