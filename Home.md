@@ -63,6 +63,7 @@ Wij zijn maandag bij elkaar gaan komen zitten om de collaboration conventions be
 
 
 # Ontwerpen
+> woensdag 22 november 2023 · Mohamed
 
 ## Atomic design component
 
@@ -84,6 +85,7 @@ Na een checkpoint te hebben gedaan bleek dat je in mijn schets geen progressive 
 
 
 # Bouwen
+> woensdag 22 november 2023 · Mohamed
 
 Ik heb een atomic component gebouwd voor mijn navbar. Ik moest voor progressive enhancement een button toevoegen en met javascript deze werkend krijgen.
 
