@@ -57,9 +57,9 @@ Om de documentatie goed op orde te houden, hanteren we weer de Developer Life Cy
 # 2e cyclus 🔁
 
 ## Collaborating conventions
-> maandag 27 november 2023 · Stefan
+> maandag 27 november 2023 · Mohamed
 
-Tijdens de tweede week was ik niet helemaal tevreden over de samenwerking. Ik merkte dat er weinig gepusht werd en de commits die geschreven werden niet heel goed aangaven wat er exact verandert was. Ik stuurde mijn team een bericht in Discord of iedereen eerder aanwezig kon zijn en we een aantal `collaborator conventions` konden opschrijven. Om in hetzelfde bestand te werken deelde ik een Share Code link waarmee zij konden meedoen en conventies op schrijven om het samenwerken te verbeteren.  
+Wij zijn maandag bij elkaar gaan komen zitten om de collaboration conventions bestand aan te maken. Hierin hebben we paar dingen besproken hoe  we verder te werk zouden gaan werken de aankomende week.
 
 <img width="1352" alt="Schermafbeelding 2023-11-27 om 13 19 37" src="https://github.com/Stefan-Espant/dont-repeat-yourself-component-library/assets/89298385/34faddb3-3f2f-481a-a25f-d55b6b52fa8d">
 
