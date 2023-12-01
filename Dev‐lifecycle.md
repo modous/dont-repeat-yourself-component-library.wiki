@@ -198,4 +198,9 @@ De performance was veel slechter op zowel mobiel als desktop. Dat lag aan de gro
 
 ![Schermafbeelding 2023-11-23 om 20 16 13](https://github.com/Stefan-Espant/dont-repeat-yourself-component-library/assets/89298385/fe9d5580-c391-47ef-8950-1b7c1326f1e4)
 
+## HTML Validatie
+
+Ook had ik naast de Lighthouse test een validatie uitgevoerd of de html acceptabel was. Ik kreeg geen errors.
+
+![Schermafbeelding 2023-11-23 om 20 07 43](https://github.com/Stefan-Espant/dont-repeat-yourself-component-library/assets/89298385/2aa20f53-d8a9-4ba9-9460-48773b2c18f2)
 
