@@ -147,7 +147,34 @@ Ik heb gebruik gemaakt van deze link voor de juiste font grootte:
 https://www.wix.com/studio/blog/font-size#:~:text=Headings%20%2D%20The%20headings%20should%20be,use%20around%2035px%20for%20headings.
 
 
+# Integreren
+
+## Live zetten op Vercel
+
+Wij hadden de website eerst live gezet op Vercel maar nadat er een error verscheen over een graph-ql request zijn we overgestapt naar Netlify
+
+## Live zetten op Netlify
+
+Wij hebben de website live kunnen zetten op Netlify:
+[Bekijk de site 📶](https://hallostrandeiland-s16.netlify.app/)
+
+# Testen
+
+Ik heb eerst een test gedaan op performance en accessibility door middel van een Lighthouse test.
+
+## Performance
+
+In ligthouse heb ik een performance test gedaan, die kwam positief terug wat ik ook had verwacht.
+
+## Accesibility
+
+Ik heb een ligthouse test gedaan, op Accessibility heb ik een score van 100%. Om verder te kijken of alles werkt op basis van toegankelijkheid doe ik nog een user test.
 
 
+Ik heb daarna zelf ook de Navigatie Component getest door middel van een User test en een Browser test. Ik heb de Browsers Safari en Chrome gebruikt om te testen beide werkten prima zonder problemen.
+
+![image](https://github.com/modous/dont-repeat-yourself-component-library/assets/34092733/2523e4a0-e611-4701-bc2c-c1daa588a8e0)
+
+Ook is mijn code volledig responsive dit heb ik zelf getest op verschillende beeldbreedtes ik gebruik hiervoor media query's.
 
 
