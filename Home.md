@@ -73,6 +73,78 @@ Ik moest een breakdown schets maken van mijn navigatie component. Ik heb hem zo 
 Hieronder kan je mijn Breakdown schets vinden van de NAV-BAR:
 ![image](https://github.com/modous/dont-repeat-yourself-component-library/assets/34092733/dda6c17b-27c5-436f-9328-33d719f76fa8)
 
+Na een checkpoint te hebben gedaan bleek dat je in mijn schets geen progressive enhancement kon terugzien. Ik heb toen maar een nieuwe schets gemaakt waar dat wel zo is:
+
+![image](https://github.com/modous/dont-repeat-yourself-component-library/assets/34092733/2331a2a9-9c69-4131-a7ac-235a97e566f0)
+
+
+
+
+
+
+
+# Bouwen
+
+Ik heb een atomic component gebouwd voor mijn navbar. Ik moest voor progressive enhancement een button toevoegen en met javascript deze werkend krijgen.
+
+Ik gebruik nu een onClick met javascript. Als de onClick true is dan laat hij de navigatie zien en door op de button te klikken veranderd hij van true naar false.
+
+Mijn javascript ziet er nu zo uit voor de button:
+
+```js
+<script>
+	import NavLogo from '../atoms/navLogo.svelte';
+	import Link from '../atoms/navLink.svelte';
+
+	let mobileDropdownActive = true;
+
+	function openMobileMenu() {
+		mobileDropdownActive = !mobileDropdownActive;
+	}
+</script>
+```
+
+In mijn html heb ik een button toegevoegd met de onClick. Er zit nu een If functie om mijn navigatie heen zodat hij de navigatie wel en niet toont:
+
+```html
+<ul>
+            <button class="Menu" on:click={openMobileMenu}>Menu</button>
+            {#if mobileDropdownActive}
+            <li>
+               <div> <a class="nav-link" href="/Berichten">Berichten</a></div>
+            </li>
+            <li>
+               <div> <a class="nav-link" href="/Activiteiten">Activiteiten</a></div>
+            </li>
+            <li>
+                <a class="nav-link" href="/Over Strandeiland">Over Strandeiland</a>
+            </li>
+            <li>
+                <a class="nav-link" href="/Planning">Planning</a>
+            </li>
+            <li>
+                <a class="nav-link" href="/Participatieteam">Participatieteam</a>
+            </li>
+            <li>
+                <a class="nav-link" href="/Personen">Personen</a>
+            </li>
+            <li>
+                <a class="nav-link" href="/Organisaties">Organisaties</a>
+            </li>
+            <li>
+                <a class="nav-link" href="/Wensen">Wensen</a>
+            </li>
+          {/if}
+        </ul>
+```
+
+Voor het maken van de X wanneer mijn menu uitklapt op de mobiele versie heb ik gebruik gemaakt van deze link:
+https://www.sliderrevolution.com/resources/css-hamburger-menu/
+
+Ik heb gebruik gemaakt van deze link voor de juiste font grootte:
+https://www.wix.com/studio/blog/font-size#:~:text=Headings%20%2D%20The%20headings%20should%20be,use%20around%2035px%20for%20headings.
+
+
 
 
 
