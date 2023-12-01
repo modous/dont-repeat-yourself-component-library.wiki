@@ -3,8 +3,6 @@ Welcome to the dont-repeat-yourself-component-library wiki!
 
 # Analyseren
 
-# 1e cyclus 🔁
-
 ## Team Canvas
 > maandag 20 november 2023 · gezamelijk
 
@@ -53,7 +51,7 @@ Om de documentatie goed op orde te houden, hanteren we weer de Developer Life Cy
 * Met behulp van de `h1` geven we vanavond nu aan welke cyclus van de `DLC` de activiteit is uitgevoerd. Omdat de DLC meerdere keren is doorlopen laten we dat op deze wijze zien.
 * Vanaf nu is bij `ontwerpen` en `bouwen` een kopje te zien genaamd: Tip voor de ontwerper/ontwikkelaar 💡. Hiermee willen we aangeven hoe zij verder met het project kunnen. Zo vertellen we aan de ontwerper dat er bijvoorbeeld van een Figma ontwerp gebruik is gemaakt en voor de ontwikkelaar van de methode `atomic design` is gebruikt om componenten op te delen in kleinere materie.
 
-# 2e cyclus 🔁
+
 
 ## Collaborating conventions
 > maandag 27 november 2023 · Mohamed
@@ -64,7 +62,16 @@ Wij zijn maandag bij elkaar gaan komen zitten om de collaboration conventions be
 
 
 
+# Ontwerpen
 
+## Atomic design component
+
+Na het college over atomic design, was het de bedoeling dat ik mijn component zou opdelen in atoms en molecules. Hiervoor heb ik eerst een schets gemaakt.
+
+Ik moest een breakdown schets maken van mijn navigatie component. Ik heb hem zo getekend dat je de navigatie ziet zonder hamburger menu op een groot scherm maar ook met een hamburger menu op een klein scherm. De bedoeling is dat de hamburger menu verdwijnt nadat je scherm boven de 980 Pixels breed is.
+
+Hieronder kan je mijn Breakdown schets vinden van de NAV-BAR:
+![image](https://github.com/modous/dont-repeat-yourself-component-library/assets/34092733/dda6c17b-27c5-436f-9328-33d719f76fa8)
 
 
 
