@@ -204,3 +204,10 @@ Ook had ik naast de Lighthouse test een validatie uitgevoerd of de html acceptab
 
 ![Schermafbeelding 2023-11-23 om 20 07 43](https://github.com/Stefan-Espant/dont-repeat-yourself-component-library/assets/89298385/2aa20f53-d8a9-4ba9-9460-48773b2c18f2)
 
+## Progressive enhancement
+
+Ook heb ik ervoor gezorgd dat de navigatiebar op elke device te gebruiken is ook als javascript niet werkt. Die ziet er zo uit:
+
+<img width="1244" alt="image" src="https://github.com/modous/dont-repeat-yourself-component-library/assets/34092733/5dba380b-fb50-405c-86f3-788988f6df3f">
+
+Het menu is uitgeklapt wanneer de javascript het niet doet. Je kan de button dan ook niet dichtklappen.
