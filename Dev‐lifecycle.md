@@ -161,43 +161,37 @@ Wij hebben de website live kunnen zetten op Netlify:
 
 # Testen
 
-Ik heb eerst een test gedaan op performance en accessibility door middel van een Lighthouse test.
-
-## Performance
-
-In ligthouse heb ik een performance test gedaan, die kwam positief terug wat ik ook had verwacht.
-
-## Accesibility
-
-Ik heb een ligthouse test gedaan, op Accessibility heb ik een score van 100%. Om verder te kijken of alles werkt op basis van toegankelijkheid doe ik nog een user test.
-
-
-Ik heb daarna zelf ook de Navigatie Component getest door middel van een User test en een Browser test. Ik heb de Browsers Safari en Chrome gebruikt om te testen beide werkten prima zonder problemen.
-
-![image](https://github.com/modous/dont-repeat-yourself-component-library/assets/34092733/2523e4a0-e611-4701-bc2c-c1daa588a8e0)
-
-Ook is mijn code volledig responsive dit heb ik zelf getest op verschillende beeldbreedtes ik gebruik hiervoor media query's.
 
 ## Google Lighthouse test
 
-Resultaten mobiel
+**Resultaten mobiel**
 
 <img width="203" alt="Schermafbeelding 2023-11-23 om 10 21 26" src="https://github.com/Stefan-Espant/dont-repeat-yourself-component-library/assets/89298385/1456a254-699a-462a-afc4-d88778e2997d">
 
-Resultaten op Desktop
+**Resultaten op Desktop**
 
 <img width="198" alt="Schermafbeelding 2023-11-23 om 10 21 44" src="https://github.com/Stefan-Espant/dont-repeat-yourself-component-library/assets/89298385/e4aa1055-5ab1-4922-a90c-a12216766546">
 
-
-### Toegankelijkheid
-
-De toegankelijkheid gaf op mobiel en desktop een score van 100%. 
 
 ### Performance
 
 De performance was veel slechter op zowel mobiel als desktop. Dat lag aan de grote afbeeldingen. 
 
 ![Schermafbeelding 2023-11-23 om 20 16 13](https://github.com/Stefan-Espant/dont-repeat-yourself-component-library/assets/89298385/fe9d5580-c391-47ef-8950-1b7c1326f1e4)
+
+## Toegankelijkheid
+
+Ik heb een Lighthouse test gedaan, op Toegankelijkheid heb ik een score van 100%. Om verder te kijken of alles werkt op basis van toegankelijkheid bekijk ik zelf nog de website en probeer ik er bijvoorbeeld doorheen te tabben.
+
+
+## Browser test
+Ik heb daarna zelf ook de Navigatie Component getest door middel van een User test en een Browser test. Ik heb de Browsers Safari en Chrome gebruikt om te testen beide werkten prima zonder problemen.
+
+![image](https://github.com/modous/dont-repeat-yourself-component-library/assets/34092733/2523e4a0-e611-4701-bc2c-c1daa588a8e0)
+
+Ook is mijn code volledig responsive dit heb ik zelf getest op verschillende beeldbreedtes ik gebruik hiervoor media query's.
+
+
 
 ## HTML Validatie
 
