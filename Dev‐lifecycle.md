@@ -185,7 +185,7 @@ Ik heb een Lighthouse test gedaan, op Toegankelijkheid heb ik een score van 100%
 
 
 ## Browser test
-Ik heb daarna zelf ook de Navigatie Component getest door middel van een User test en een Browser test. Ik heb de Browsers Safari en Chrome gebruikt om te testen beide werkten prima zonder problemen.
+Ik heb daarna zelf ook de Navigatie Component getest door middel van een een Browser test. Ik heb de Browsers Safari en Chrome gebruikt om te testen beide werkten prima zonder problemen.
 
 ![image](https://github.com/modous/dont-repeat-yourself-component-library/assets/34092733/2523e4a0-e611-4701-bc2c-c1daa588a8e0)
 
