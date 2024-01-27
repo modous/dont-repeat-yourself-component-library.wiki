@@ -179,7 +179,7 @@ De performance was veel slechter op zowel mobiel als desktop. Dat lag aan de gro
 
 ![Schermafbeelding 2023-11-23 om 20 16 13](https://github.com/Stefan-Espant/dont-repeat-yourself-component-library/assets/89298385/fe9d5580-c391-47ef-8950-1b7c1326f1e4)
 
-## Toegankelijkheid
+### Toegankelijkheid
 
 Ik heb een Lighthouse test gedaan, op Toegankelijkheid heb ik een score van 100%. Om verder te kijken of alles werkt op basis van toegankelijkheid bekijk ik zelf nog de website en probeer ik er bijvoorbeeld doorheen te tabben.
 
